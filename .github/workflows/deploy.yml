@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - main
+      - master
   workflow_dispatch:
 
 permissions:
@@ -27,8 +28,11 @@ jobs:
         with:
           node-version: "22"
 
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
       - name: Install dependencies
-        run: npm install --no-audit --no-fund
+        run: npm install --legacy-peer-deps --no-audit --no-fund
 
       - name: Jalankan unit test
         run: npx tsx --test src/utils/blogUtils.test.ts
@@ -38,9 +42,6 @@ jobs:
 
       - name: Build aplikasi
         run: npm run build
-
-      - name: Configure GitHub Pages
-        uses: actions/configure-pages@v5
 
       - name: Upload artefak build
         uses: actions/upload-pages-artifact@v3
