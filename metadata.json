@@ -1,0 +1,6 @@
+{
+  "name": "Gett Life Journal — Aplikasi Massage Terbaik Denpasar Bali",
+  "description": "Blog ulasan lengkap, keunggulan, perbandingan 5 aplikasi massage terbaik di Denpasar Bali, dan panduan cara booking layanan Gett Life.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
